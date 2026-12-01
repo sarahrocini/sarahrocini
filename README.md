@@ -80,7 +80,7 @@
 
 ---
 
-## ୨ৎ Minha cobrinha das contribuições 🐍
+## ୨ৎ Minhas contribuições 🐍
 
 <div align="center">
 
